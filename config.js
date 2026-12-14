@@ -4,4 +4,4 @@ window.MT7_API = "https://script.google.com/macros/s/AKfycbxndZ3qDEkKlq6_sa-Jw32
 // Сурагч ангиа өөрөө бичнэ (ж: 7а). Энэ жагсаалт зөвхөн санал болгоно, хоосон [] байж болно.
 window.MT7_CLASSES = ["7а", "7б", "7в", "7г"];
 // Сервергүй (офлайн) үед багшийн нууц код
-window.MT7_OFFLINE_PIN = "TUUL1213";
+window.MT7_OFFLINE_PIN = "1234";
